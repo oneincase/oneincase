@@ -26,6 +26,7 @@ const decode = (s) =>
 const found = [];
 for (const m of md.matchAll(/src="([^"]+)"/g)) found.push({ kind: "img src", url: decode(m[1]) });
 for (const m of md.matchAll(/srcset="([^"]+)"/g)) found.push({ kind: "source srcset", url: decode(m[1]) });
+for (const m of md.matchAll(/href="(https?:[^"]+)"/g)) found.push({ kind: "md link", url: decode(m[1]) });
 for (const m of md.matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)) found.push({ kind: "md link", url: decode(m[1]) });
 
 const seen = new Map();
@@ -86,12 +87,17 @@ if (noNet) {
   process.exit(bad ? 1 : 0);
 }
 
-async function head(url) {
+async function head(url, attempt = 0) {
   // GitHub's camo proxy fetches with no referer; mimic a plain GET.
   const res = await fetch(url, {
     redirect: "follow",
     headers: { "user-agent": "Mozilla/5.0 (readme-asset-check)" },
   });
+  await res.body?.cancel();
+  if (res.status >= 500 && attempt < 2) {
+    await new Promise(resolve => setTimeout(resolve, 750 * (attempt + 1)));
+    return head(url, attempt + 1);
+  }
   const ct = res.headers.get("content-type") || "";
   return { status: res.status, ct };
 }
@@ -109,7 +115,7 @@ const results = await Promise.all(
 );
 for (const r of results) {
   const pendingOutput = r.status === 404 && isOutputBranchAsset(r.url);
-  const ok = pendingOutput || (r.status === 200 && /image|svg|xml/i.test(r.ct + " svg xml"));
+  const ok = pendingOutput || (r.status === 200 && /^image\//i.test(r.ct));
   if (!ok) bad += 1;
   const verdict = ok ? (pendingOutput ? "WAIT" : "OK  ") : "BAD ";
   console.log(`${verdict}  ${String(r.status).padStart(4)}  ${r.ct.slice(0, 28).padEnd(28)}  ${r.url.slice(0, 118)}`);

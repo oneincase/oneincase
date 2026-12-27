@@ -1,160 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="ONEINCASE — cyberpunk">
-  <title>ONEINCASE // CYBERPUNK</title>
-  <style>
-    .wm{font-family:'SFMono-Regular',ui-monospace,Consolas,'Liberation Mono',Menlo,'Courier New',monospace;font-weight:700;font-size:76px;letter-spacing:.15em;fill:#1B0A30}
-    .edge{stroke:#1B0A30;stroke-width:1.4}
-    .lbl{font-family:'SFMono-Regular',ui-monospace,Consolas,'Liberation Mono',Menlo,'Courier New',monospace;font-weight:400;font-size:15px;letter-spacing:.42em;fill:#0089A8}
-    .sub{font-family:'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei','SFMono-Regular',ui-monospace,Consolas,'Liberation Mono',Menlo,'Courier New',monospace;font-weight:600;font-size:18px;letter-spacing:.14em;fill:#1B0A30}
-    .meta{font-family:'SFMono-Regular',ui-monospace,Consolas,'Liberation Mono',Menlo,'Courier New',monospace;font-weight:400;font-size:11px;letter-spacing:.30em;fill:#453A5E}
-    @keyframes jitter{
-      0%,86%,100%{transform:translate(0,0);opacity:0}
-      87%{transform:translate(-5px,1px);opacity:.85}
-      89%{transform:translate(4px,-2px);opacity:.7}
-      91%{transform:translate(-2px,2px);opacity:.85}
-      93%{transform:translate(0,0);opacity:0}
-    }
-    @keyframes sweep{0%{transform:translateY(-30px)}100%{transform:translateY(390px)}}
-    @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
-    @keyframes scan{0%{background-position-y:0}100%{background-position-y:6px}}
-    .glitch{animation:jitter 5.5s steps(1,end) infinite}
-    .glitch2{animation:jitter 5.5s steps(1,end) .14s infinite}
-    .sweep{animation:sweep 6.5s linear infinite}
-    .blink{animation:breathe 2.4s ease-in-out infinite}
-    .on{animation:breathe 4s ease-in-out infinite}
-    .on2{animation:breathe 4s ease-in-out 2s infinite}
-  </style>
-
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F7F2FF"/>
-      <stop offset=".55" stop-color="#E2F7FF"/>
-      <stop offset="1" stop-color="#F7F2FF"/>
-    </linearGradient>
-    <radialGradient id="halo" cx=".5" cy=".42" r=".62">
-      <stop offset="0" stop-color="#0089A8" stop-opacity=".30"/>
-      <stop offset=".5" stop-color="#C40E6C" stop-opacity=".13"/>
-      <stop offset="1" stop-color="#C40E6C" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="gridfade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0089A8" stop-opacity="0"/>
-      <stop offset="1" stop-color="#0089A8" stop-opacity=".55"/>
-    </linearGradient>
-    <radialGradient id="vig" cx=".5" cy=".5" r=".75">
-      <stop offset=".55" stop-color="#000" stop-opacity="0"/>
-      <stop offset="1" stop-color="#000" stop-opacity="0.06"/>
-    </radialGradient>
-    <linearGradient id="sweepg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0089A8" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#0089A8" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#0089A8" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="neon" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="7" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3"/>
-    </filter>
-    <clipPath id="frame"><rect x="0" y="0" width="1200" height="360"/></clipPath>
-  </defs>
-
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="360" fill="url(#bg)"/>
-    <rect width="1200" height="360" fill="url(#halo)"/>
-
-    <g opacity=".5">
-      <g stroke="#0089A8" stroke-width="1" opacity=".30">
-        <line x1="0" y1="88" x2="1200" y2="88"/>
-        <line x1="0" y1="268" x2="1200" y2="268" stroke-width="1.6" opacity=".8"/>
-      </g>
-      <g stroke="url(#gridfade)" stroke-width="1">
-        <line x1="0" y1="268.0" x2="1200" y2="268.0"/>
-        <line x1="0" y1="269.1" x2="1200" y2="269.1"/>
-        <line x1="0" y1="271.9" x2="1200" y2="271.9"/>
-        <line x1="0" y1="276.3" x2="1200" y2="276.3"/>
-        <line x1="0" y1="282.2" x2="1200" y2="282.2"/>
-        <line x1="0" y1="289.4" x2="1200" y2="289.4"/>
-        <line x1="0" y1="298.0" x2="1200" y2="298.0"/>
-        <line x1="0" y1="307.9" x2="1200" y2="307.9"/>
-        <line x1="0" y1="319.0" x2="1200" y2="319.0"/>
-        <line x1="0" y1="331.5" x2="1200" y2="331.5"/>
-        <line x1="0" y1="345.1" x2="1200" y2="345.1"/>
-        <line x1="0" y1="360.0" x2="1200" y2="360.0"/>
-        <line x1="488.0" y1="268" x2="-1738.0" y2="360"/>
-        <line x1="496.0" y1="268" x2="-1571.0" y2="360"/>
-        <line x1="504.0" y1="268" x2="-1404.0" y2="360"/>
-        <line x1="512.0" y1="268" x2="-1237.0" y2="360"/>
-        <line x1="520.0" y1="268" x2="-1070.0" y2="360"/>
-        <line x1="528.0" y1="268" x2="-903.0" y2="360"/>
-        <line x1="536.0" y1="268" x2="-736.0" y2="360"/>
-        <line x1="544.0" y1="268" x2="-569.0" y2="360"/>
-        <line x1="552.0" y1="268" x2="-402.0" y2="360"/>
-        <line x1="560.0" y1="268" x2="-235.0" y2="360"/>
-        <line x1="568.0" y1="268" x2="-68.0" y2="360"/>
-        <line x1="576.0" y1="268" x2="99.0" y2="360"/>
-        <line x1="584.0" y1="268" x2="266.0" y2="360"/>
-        <line x1="592.0" y1="268" x2="433.0" y2="360"/>
-        <line x1="600.0" y1="268" x2="600.0" y2="360"/>
-        <line x1="608.0" y1="268" x2="767.0" y2="360"/>
-        <line x1="616.0" y1="268" x2="934.0" y2="360"/>
-        <line x1="624.0" y1="268" x2="1101.0" y2="360"/>
-        <line x1="632.0" y1="268" x2="1268.0" y2="360"/>
-        <line x1="640.0" y1="268" x2="1435.0" y2="360"/>
-        <line x1="648.0" y1="268" x2="1602.0" y2="360"/>
-        <line x1="656.0" y1="268" x2="1769.0" y2="360"/>
-        <line x1="664.0" y1="268" x2="1936.0" y2="360"/>
-        <line x1="672.0" y1="268" x2="2103.0" y2="360"/>
-        <line x1="680.0" y1="268" x2="2270.0" y2="360"/>
-        <line x1="688.0" y1="268" x2="2437.0" y2="360"/>
-        <line x1="696.0" y1="268" x2="2604.0" y2="360"/>
-        <line x1="704.0" y1="268" x2="2771.0" y2="360"/>
-        <line x1="712.0" y1="268" x2="2938.0" y2="360"/>
-      </g>
-    </g>
-
-    <!-- side rails -->
-    <rect x="26" y="26" width="6" height="46" fill="#0089A8"/>
-    <rect x="26" y="288" width="6" height="46" fill="#C40E6C"/>
-    <rect x="1168" y="26" width="6" height="46" fill="#C40E6C"/>
-    <rect x="1168" y="288" width="6" height="46" fill="#0089A8"/>
-
-    <text class="lbl" x="600" y="72" text-anchor="middle">CYBERPUNK &#183; DESKTOP ENGINEER &#183; RUST &#215; GPU</text>
-
-    <!-- wordmark -->
-    <g text-anchor="middle">
-      <text class="wm glitch" x="600" y="196" fill="#C40E6C" opacity="0">ONEINCASE</text>
-      <text class="wm glitch2" x="600" y="196" fill="#0089A8" opacity="0">ONEINCASE</text>
-      <g filter="url(#soft)" opacity="0.22">
-        <text class="wm" x="600" y="196" fill="#0089A8">ONEINCASE</text>
-      </g>
-      <text class="wm edge" x="600" y="196" stroke="#1B0A30" stroke-width="1.4">ONEINCASE</text>
-    </g>
-
-    <rect x="360" y="222" width="480" height="2" fill="#C40E6C" opacity=".85"/>
-    <rect x="470" y="234" width="260" height="2" fill="#0089A8" opacity=".55"/>
-
-    <text class="sub" x="600" y="272" text-anchor="middle">&#25226;&#26790;&#35013;&#36827;&#26579;&#33394;&#22120; &#183; shipping pixels &amp; shaders</text>
-
-    <text class="meta" x="52" y="332">SYS//PROFILE</text>
-    <text class="meta" x="52" y="332" opacity="0">.</text>
-    <text class="meta" x="248" y="332" fill="#0089A8">SIGNAL <tspan text-decoration="none">&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;</tspan></text>
-    <text class="meta" x="452" y="332" fill="#007A42">GPU <tspan>&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;</tspan></text>
-    <text class="meta" x="620" y="332" fill="#8A6100">LATENCY <tspan>&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;&#9608;</tspan></text>
-    <text class="meta blink" x="1148" y="332" text-anchor="end" fill="#C40E6C">&#9679; ONLINE</text>
-
-    <!-- corner brackets -->
-    <g stroke="#C40E6C" stroke-width="2" fill="none" opacity=".9">
-      <path d="M14 40 L14 14 L40 14"/>
-      <path d="M1160 14 L1186 14 L1186 40"/>
-    </g>
-    <g stroke="#0089A8" stroke-width="2" fill="none" opacity=".9">
-      <path d="M14 320 L14 346 L40 346"/>
-      <path d="M1160 346 L1186 346 L1186 320"/>
-    </g>
-
-    <rect class="sweep" x="0" y="-30" width="1200" height="30" fill="url(#sweepg)"/>
-    <rect width="1200" height="360" fill="url(#vig)"/>
-  </g>
-
-  <rect x="1" y="1" width="1198" height="358" fill="none" stroke="#8F7BB0" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="228" viewBox="0 0 1200 228">
+<title>oneincase</title>
+<rect width="1200" height="228" rx="20" fill="#e1f5ee"/>
+<path stroke="#b4e2d7" stroke-width="6" d="M0 37h120m17 0h30M347 48h87m16 0h22M540 192h120m14 0h39M201 185h62m14 0h20M0 164h35M719 24h86M830 175h43M1100 32h100M1124 151h76M1053 196h84m14 0h18"/>
+<path fill="none" stroke="#58b2a2" stroke-width="5" d="M781 71h18v18h-18zM824 47h9v9h-9zM815 110h7v7h-7z"/>
+<g transform="translate(76 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1z"/>
+</g>
+<g transform="translate(154 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1z"/>
+</g>
+<g transform="translate(232 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1z"/>
+</g>
+<g transform="translate(310 60) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M0 0h1v1h-1zM1 0h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1z"/>
+</g>
+<g transform="translate(349 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1z"/>
+</g>
+<g transform="translate(427 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1z"/>
+</g>
+<g transform="translate(505 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1z"/>
+</g>
+<g transform="translate(583 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1z"/>
+</g>
+<g transform="translate(661 86) scale(13)" shape-rendering="crispEdges">
+<path fill="#123841" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1z"/>
+</g>
+<g transform="translate(853 49) scale(10)" shape-rendering="crispEdges">
+<path fill="#e74627" d="M11 0h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM14 1h1v1h-1zM15 1h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM26 4h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM25 5h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM24 6h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM25 7h1v1h-1zM26 8h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1z"/>
+<path fill="#ff873e" d="M12 1h1v1h-1zM13 1h1v1h-1zM26 2h1v1h-1zM27 2h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM22 5h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM12 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM6 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM13 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1z"/>
+<path fill="#fffaf0" d="M7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM17 3h1v1h-1zM18 3h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM15 4h1v1h-1zM16 4h1v1h-1zM17 4h1v1h-1zM20 4h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM21 5h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM21 7h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1z"/>
+<path fill="#fff" d="M3 6h1v1h-1zM3 7h1v1h-1z"/>
+<path fill="#142c39" d="M4 6h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1z"/>
+<path fill="#98ccc6" d="M5 9h1v1h-1zM6 9h1v1h-1zM19 9h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1z"/>
+</g>
 </svg>
